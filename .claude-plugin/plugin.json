@@ -1,0 +1,20 @@
+{
+  "name": "oyeh",
+  "version": "1.0.2",
+  "description": "Explain it once. Move chosen context, locked constraints, and files across your AI apps or accepted friends — held only until pickup.",
+  "author": {
+    "name": "AmKen Technologies Incorporated",
+    "url": "https://www.oyeh.app"
+  },
+  "homepage": "https://www.oyeh.app",
+  "repository": "https://github.com/amkentech/oyeh",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "context-handoff",
+    "interoperability",
+    "intraoperability",
+    "remote-mcp"
+  ],
+  "mcpServers": "./.mcp.json"
+}

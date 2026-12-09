@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "oyeh": {
+      "type": "http",
+      "url": "https://oyeh.app/lite"
+    }
+  }
+}

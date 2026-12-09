@@ -175,6 +175,6 @@ More examples you can say in any connected app:
 
 ## What's in This Repository
 
-This repository is the public connector manifest and setup documentation for Oyeh (`plugin.json`, `mcp.json`, `mcp_config.json`, `gemini-extension.json`, `server.json`, and platform guides). The hosted Oyeh service itself is closed-source and operated by AmKen Technologies Incorporated.
+This repository is the public connector manifest and setup documentation for Oyeh (`plugin.json`, `mcp.json`, `mcp_config.json`, `gemini-extension.json`, `.claude-plugin/plugin.json`, `.mcp.json`, `server.json`, and platform guides). The hosted Oyeh service itself is closed-source and operated by AmKen Technologies Incorporated.
 
 Found a setup quirk in a client, or want a guide for another MCP app? [Open an issue](https://github.com/amkentech/oyeh/issues).
