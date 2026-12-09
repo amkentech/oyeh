@@ -16,6 +16,12 @@
   <a href="./PRIVACY.md">Privacy</a>
 </p>
 
+<p align="center">
+  <img src="./demo/oyeh-handoff.gif" width="480" alt="Real recording. Claude Code sends one item and a locked constraint, Dinner budget stays under $400 total, to ChatGPT. ChatGPT picks it up, plans a $340 dinner and reports the budget constraint satisfied. The receipt back in Claude Code reads: confirmed shown; delivered and purged from Oyeh." />
+  <br/>
+  <sub>A real handoff, recorded December 9, 2026: Claude Code to ChatGPT with one locked constraint and the purge receipt. Waits sped up.</sub>
+</p>
+
 ---
 
 ## Why Oyeh (and not a second brain)
