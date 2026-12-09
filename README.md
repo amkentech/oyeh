@@ -64,6 +64,7 @@ The same loop we run every day across Claude, ChatGPT and Gemini, recorded Decem
     <td valign="top"><b>Bring the work back.</b> ChatGPT sends its plan to Claude as <code>report.md</code>. Both locked rules travel with it, and Claude gets the exact file that was sent.</td>
   </tr>
 </table>
+<p align="center"><sub>Click any recording to view full size.</sub></p>
 
 ---
 
@@ -118,7 +119,18 @@ This repository includes `plugin.json` and `mcp.json` at its root for direct imp
 2. Open the plugin, click **Connect**, and sign in to Oyeh.
 3. Turn on `oyeh` under **Connectors** in a new thread.
 
-### Gemini / Antigravity / Grok / Any Other MCP Client
+### Gemini CLI & Google Antigravity
+This repository includes `gemini-extension.json` (Gemini CLI Extension Gallery) and `plugin.json` + `mcp_config.json` (Antigravity):
+```bash
+# Gemini CLI
+gemini extensions install https://github.com/amkentech/oyeh
+
+# Google Antigravity CLI
+agy plugin install https://github.com/amkentech/oyeh
+```
+*(Or add Oyeh directly as a remote Streamable HTTP server: `gemini mcp add --transport http oyeh https://oyeh.app/lite`.)*
+
+### Grok / Any Other MCP Client
 Any assistant that supports remote `streamable-http` MCP servers with OAuth can connect directly using:
 ```json
 {
@@ -163,6 +175,6 @@ More examples you can say in any connected app:
 
 ## What's in This Repository
 
-This repository is the public connector manifest and setup documentation for Oyeh (`plugin.json`, `mcp.json`, `server.json`, and platform guides). The hosted Oyeh service itself is closed-source and operated by AmKen Technologies Incorporated.
+This repository is the public connector manifest and setup documentation for Oyeh (`plugin.json`, `mcp.json`, `mcp_config.json`, `gemini-extension.json`, `server.json`, and platform guides). The hosted Oyeh service itself is closed-source and operated by AmKen Technologies Incorporated.
 
 Found a setup quirk in a client, or want a guide for another MCP app? [Open an issue](https://github.com/amkentech/oyeh/issues).

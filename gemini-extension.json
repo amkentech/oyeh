@@ -1,0 +1,11 @@
+{
+  "name": "oyeh",
+  "version": "1.0.2",
+  "description": "Move chosen context, locked constraints, and files across your AI apps or accepted friends — held only until pickup.",
+  "mcpServers": {
+    "oyeh": {
+      "httpUrl": "https://oyeh.app/lite",
+      "description": "Oyeh remote MCP connector (Streamable HTTP, OAuth) for cross-app and workspace context handoffs."
+    }
+  }
+}
