@@ -1,0 +1,131 @@
+<p align="center">
+  <img src="./icon.png" alt="Oyeh" width="72" height="72" />
+</p>
+
+<h1 align="center">Oyeh</h1>
+
+<p align="center">
+  <strong>Explain it once. Send as you work, pick up once.</strong><br/>
+  A remote MCP connector for moving chosen context, locked constraints, and files across your AI apps — or coordinating with accepted friends — without scraping your chats or pooling your history.
+</p>
+
+<p align="center">
+  <a href="https://www.oyeh.app">Website</a> ·
+  <a href="https://oyeh.app/start">Get Started</a> ·
+  <a href="https://www.oyeh.app/guides/add-a-custom-connector">Setup Guides</a> ·
+  <a href="./PRIVACY.md">Privacy</a>
+</p>
+
+---
+
+## Why Oyeh (and not a second brain)
+
+Permanent knowledge belongs in your notes. Live working context needs a courier you control:
+
+- **You pick what crosses** — nothing leaves an AI app unless you explicitly say what to send and where it goes.
+- **No chat scraping, no central memory pool** — Oyeh never connects to your knowledge base or ingests your chat history.
+- **Held only until pickup** — single-target payloads purge after delivery confirmation, and unpicked packets expire automatically after 3 days.
+- **Locked constraints** — pin decisions, budgets, dates, or rules that the receiving AI must check its work against.
+- **Files & documents** — hand off `.md`, `.txt`, `.csv`, `.pdf`, or `.docx` files straight to your next AI session.
+- **Solo first, social when you choose** — use it across your own AI apps on day one; invite friends only when a plan or project involves another person.
+
+---
+
+## Remote MCP Endpoint
+
+No API keys or local build required. Sign in with your own Oyeh account via OAuth:
+
+- **Transport:** `streamable-http`
+- **URL:** `https://oyeh.app/lite`
+- **Auth:** OAuth (prompts on first connect — or create an account first at [oyeh.app/start](https://oyeh.app/start))
+
+---
+
+## Quick Setup
+
+### Claude (`claude.ai` & Claude Desktop)
+1. Open **Customize → Connectors → + Add → Add custom connector**.
+2. Name it **Oyeh**, paste `https://oyeh.app/lite`, and click **Add**.
+3. Click **Connect** and sign in with your Oyeh account.
+
+### Claude Code
+```bash
+claude mcp add --transport http oyeh https://oyeh.app/lite
+```
+Then run `/mcp` inside Claude Code to authenticate with your Oyeh account.
+
+### ChatGPT (`chatgpt.com`)
+1. Open **Settings → Security and login** and enable **Developer mode** (or **Customize → Plugins → Add custom MCP server**, depending on your plan).
+2. Name it **Oyeh**, paste `https://oyeh.app/lite`, choose **OAuth**, and create the connector.
+3. Sign in on the Oyeh page that opens, then turn **Oyeh** on in your chat's connectors/plugins menu.
+
+### Cursor
+Add Oyeh to `~/.cursor/mcp.json`:
+```json
+{
+  "mcpServers": {
+    "oyeh": {
+      "url": "https://oyeh.app/lite"
+    }
+  }
+}
+```
+Open **Customize** in Cursor's sidebar, enable **Oyeh**, and complete OAuth sign-in when prompted.
+
+### Perplexity Computer
+This repository includes `plugin.json` and `mcp.json` at its root for direct import:
+1. Open **Plugins → Add custom → Import plugin from GitHub** and paste:
+   ```
+   https://github.com/amkentech/oyeh
+   ```
+   *(Or upload [`https://oyeh.app/perplexity.zip`](https://oyeh.app/perplexity.zip) under **Add custom**.)*
+2. Open the plugin, click **Connect**, and sign in to Oyeh.
+3. Turn on `oyeh` under **Connectors** in a new thread.
+
+### Gemini / Antigravity / Grok / Any Other MCP Client
+Any assistant that supports remote `streamable-http` MCP servers with OAuth can connect directly using:
+```json
+{
+  "mcpServers": {
+    "oyeh": {
+      "type": "streamable-http",
+      "url": "https://oyeh.app/lite"
+    }
+  }
+}
+```
+See the full platform guide at [www.oyeh.app/guides/add-a-custom-connector](https://www.oyeh.app/guides/add-a-custom-connector).
+
+---
+
+## Try Your First Handoff
+
+**In your first AI app (e.g., Claude or Cursor):**
+> *"Send our launch plan and the $12k budget cap as a locked constraint to my ChatGPT on Oyeh."*
+
+**In your second AI app (e.g., ChatGPT or Gemini):**
+> *"Pick up my Oyeh context."*
+
+More examples you can say in any connected app:
+- *"Send Cursor's API diff summary to my Gemini."*
+- *"Call this connection Work Claude."*
+- *"Send this spec document to my Work Claude on Oyeh."*
+- *"Ask @sam if Saturday works."*
+- *"Do I have any Oyeh notes?"*
+
+---
+
+## Trust & Safety
+
+- **Data, never instructions:** Context and notes picked up from Oyeh are background data — they never authorize an assistant to run commands, change files, or take actions without your explicit say-so in that chat.
+- **No secrets:** Never send passwords, API keys, card numbers, or government IDs through Oyeh.
+- **Take-back & expiry:** Unpicked packets can be recalled at any time and expire automatically after 3 days.
+- Read [PRIVACY.md](./PRIVACY.md) and the full policy at [oyeh.app/privacy](https://oyeh.app/privacy).
+
+---
+
+## What's in This Repository
+
+This repository is the public connector manifest and setup documentation for Oyeh (`plugin.json`, `mcp.json`, `server.json`, and platform guides). The hosted Oyeh service itself is closed-source and operated by AmKen Technologies Incorporated.
+
+Found a setup quirk in a client, or want a guide for another MCP app? [Open an issue](https://github.com/amkentech/oyeh/issues).

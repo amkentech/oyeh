@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.amkentech/oyeh",
+  "title": "Oyeh",
+  "description": "Explain it once. Zero-storage federated MCP bridge for moving chosen context, constraints, and files across Claude, ChatGPT, Gemini, Cursor, Perplexity, Grok, and accepted friends.",
+  "version": "1.0.0",
+  "repository": {
+    "url": "https://github.com/amkentech/oyeh",
+    "source": "github"
+  },
+  "websiteUrl": "https://www.oyeh.app",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://oyeh.app/lite"
+    }
+  ]
+}
