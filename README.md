@@ -48,6 +48,25 @@ Permanent knowledge belongs in your notes. Live working context needs a courier 
 
 ---
 
+## How we use it
+
+The same loop we run every day across Claude, ChatGPT and Gemini, recorded December 9, 2026 with a demo task. Every handoff is real; waits are sped up.
+
+<table>
+  <tr>
+    <td width="33%" valign="top"><img src="./demo/oyeh-uc-fanout.gif" alt="Claude Code sends test-brief.md with a locked constraint to ChatGPT and to Gemini in Antigravity; both pick it up, mark every step untested, and both receipts read delivered and purged from Oyeh." /></td>
+    <td width="33%" valign="top"><img src="./demo/oyeh-uc-addition.gif" alt="After ChatGPT has the brief, Claude Code sends an addition with the locked constraint Use a visible browser. No headless runs. ChatGPT makes it step 1 of the plan." /></td>
+    <td width="33%" valign="top"><img src="./demo/oyeh-uc-report.gif" alt="ChatGPT sends report.md to Claude through Oyeh with both locked constraints; Claude Code picks it up, the fingerprint matches what was sent, and the packet is purged." /></td>
+  </tr>
+  <tr>
+    <td valign="top"><b>One brief, two AIs.</b> Claude sends the same brief and locked rule to ChatGPT and Gemini. Each picks it up on its own, and each copy is purged once shown.</td>
+    <td valign="top"><b>Add a rule mid-task.</b> The brief is already picked up. A new locked rule follows as an addition, and ChatGPT puts it first in the plan.</td>
+    <td valign="top"><b>Bring the work back.</b> ChatGPT sends its plan to Claude as <code>report.md</code>. Both locked rules travel with it, and Claude gets the exact file that was sent.</td>
+  </tr>
+</table>
+
+---
+
 ## Remote MCP Endpoint
 
 No API keys or local build required. Sign in with your own Oyeh account via OAuth:
