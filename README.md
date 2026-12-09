@@ -13,6 +13,7 @@
   <a href="https://www.oyeh.app">Website</a> ·
   <a href="https://oyeh.app/start">Get Started</a> ·
   <a href="https://www.oyeh.app/guides/add-a-custom-connector">Setup Guides</a> ·
+  <a href="https://www.oyeh.app/guides/intraoperability">Intraoperability</a> ·
   <a href="./PRIVACY.md">Privacy</a>
 </p>
 
@@ -21,6 +22,16 @@
   <br/>
   <sub>A real handoff, recorded December 9, 2026: Claude Code to ChatGPT with one locked constraint and the purge receipt. Waits sped up.</sub>
 </p>
+
+---
+
+## Works across layers (Interoperability + Intraoperability)
+
+You don't need two different AI vendors to get value from Oyeh — it moves chosen context cleanly across every layer of how you work:
+
+- **Same platform, different sessions or workspaces (intraoperability):** Hand off a clean summary, file, or locked constraints between nicknamed connections on the *same* platform (for example, `Claude Desktop` → `Claude Code`, or `Work Claude` → a fresh chat) without copy-pasting or pooling your full history.
+- **Same platform, different people (without a shared group room):** Finish a plan, spec, or draft in your own AI flow and pass only the chosen packet to an accepted colleague or friend on the same platform (or a different one) — both of you stay in your own private state instead of losing context in a shared room. Read [Intraoperability vs. group chats](https://www.oyeh.app/guides/intraoperability).
+- **Across different AI platforms (interoperability):** Research in Perplexity or Gemini, build in Cursor or Claude Code, review in ChatGPT — moving only the exact packet, file, or constraints you pick. Read [Interoperable context across AI apps](https://www.oyeh.app/guides/interoperable-context).
 
 ---
 
@@ -113,9 +124,10 @@ See the full platform guide at [www.oyeh.app/guides/add-a-custom-connector](http
 > *"Pick up my Oyeh context."*
 
 More examples you can say in any connected app:
-- *"Send Cursor's API diff summary to my Gemini."*
 - *"Call this connection Work Claude."*
-- *"Send this spec document to my Work Claude on Oyeh."*
+- *"Send this spec document to my Work Claude on Oyeh."* *(same platform, different workspace)*
+- *"Send Ana the finished rollout plan and budget constraints without sharing my whole chat."* *(person-to-person without a shared group room)*
+- *"Send Cursor's API diff summary to my Gemini."* *(cross-platform)*
 - *"Ask @sam if Saturday works."*
 - *"Do I have any Oyeh notes?"*
 
