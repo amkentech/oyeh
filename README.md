@@ -81,9 +81,12 @@ No API keys or local build required. Sign in with your own Oyeh account via OAut
 ## Quick Setup
 
 ### Claude (`claude.ai` & Claude Desktop)
-1. Open **Customize → Connectors → + Add → Add custom connector**.
-2. Name it **Oyeh**, paste `https://oyeh.app/lite`, and click **Add**.
-3. Click **Connect** and sign in with your Oyeh account.
+Oyeh is live in the **Claude Directory** — no URL copy-paste required:
+1. Open [**Oyeh in the Claude Directory**](https://claude.ai/directory/538179d0-5f48-42d1-86d8-bd3280961757) and click **Connect**.
+2. Sign in with your Oyeh account on the page that opens (or press **Continue** if you already signed in at [oyeh.app/start](https://oyeh.app/start)).
+3. In a chat, open the **+** menu → **Connectors** and make sure **Oyeh** is enabled.
+
+*(Manual fallback: **Customize → Connectors → + Add → Add custom connector**, name it **Oyeh**, and paste `https://oyeh.app/lite`.)*
 
 ### Claude Code
 ```bash
