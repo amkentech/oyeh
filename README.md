@@ -4,6 +4,8 @@
 
 <h1 align="center">Oyeh</h1>
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-amkentech-oyeh-49119fc8/badge.svg)](https://www.tensorblock.co/mcp/servers/github-amkentech-oyeh-49119fc8)
+
 <p align="center">
   <strong>Explain it once. Send as you work, pick up once.</strong><br/>
   A remote MCP connector for moving chosen context, locked constraints, and files across your AI apps — or coordinating with accepted friends — without scraping your chats or pooling your history.
