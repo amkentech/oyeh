@@ -1,8 +1,17 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "oyeh",
-  "version": "1.0.0",
-  "description": "Explain it once. Move chosen context, locked constraints, and files across your AI apps (Claude, ChatGPT, Gemini, Cursor, Perplexity, Grok, and any MCP client), or leave notes for accepted friends — held only until pickup.",
+  "version": "1.0.3",
+  "description": "Move selected context, constraints and files between AI apps or share notes with accepted contacts through Oyeh.",
   "homepage": "https://www.oyeh.app",
-  "repository": "https://github.com/amkentech/oyeh"
+  "repository": "https://github.com/amkentech/oyeh",
+  "extensions": {
+    "com.nousresearch.hermes": {
+      "servers": {
+        "oyeh": {
+          "trust": "untrusted"
+        }
+      }
+    }
+  }
 }

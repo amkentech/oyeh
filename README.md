@@ -133,6 +133,32 @@ agy plugin install https://github.com/amkentech/oyeh
 ```
 *(Or add Oyeh directly as a remote Streamable HTTP server: `gemini mcp add --transport http oyeh https://oyeh.app/lite`.)*
 
+### Hermes Agent
+
+Oyeh connects to a hosted MCP server. Each tool call sends its arguments to Oyeh. Depending on which tools you enable, calls can read account data, send messages, share files or change account settings. The hosted tool list can change independently of the plugin version.
+
+1. In your active Hermes profile's `config.yaml`, merge the following entry into `mcp_servers`. If you already ran `hermes mcp add oyeh --url https://oyeh.app/lite --auth oauth`, update the existing `oyeh` entry. Keep approvals enabled and use `trust: untrusted` so Hermes asks for approval even on reads. Choose one-time approval to review each call.
+
+   ```yaml
+   mcp_servers:
+     oyeh:
+       url: https://oyeh.app/lite
+       auth: oauth
+       trust: untrusted
+       tools:
+         include:
+           - context_status
+           - send_context
+           - pick_up_context
+           - confirm_context_shown
+   ```
+
+2. Run `hermes mcp login oyeh` and sign in on `oyeh.app`. Hermes stores OAuth credentials locally. Keep them out of chat and your configuration. The portable package requests approvals, but sign-in still needs the native OAuth configuration above.
+3. Start a new session and ask Oyeh to check your connection. For delivery to one connection, use the exact displayed name (`to_name`), such as “Hermes Agent 2”. Review the destination and contents before approving a send.
+4. After pickup, approve `confirm_context_shown` only once the handoff has been shown to you. Oyeh clears a single-recipient payload after delivery confirmation. Uncollected context expires after three days.
+
+See the [Hermes MCP guide](https://hermesagent.com/docs/user-guide/features/mcp) and [Oyeh privacy information](https://oyeh.app/privacy).
+
 ### Grok / Any Other MCP Client
 Any assistant that supports remote `streamable-http` MCP servers with OAuth can connect directly using:
 ```json
